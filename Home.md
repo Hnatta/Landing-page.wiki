@@ -8,4 +8,4 @@ https://lp-connected-succsess.blogspot.com/?m=0
 
 contoh : 
 
-<input type="hidden" name="redir" value="https://lp-connected-succsess.blogspot.com/?m=0">
+#<input type="hidden" name="redir" value="https://lp-connected-succsess.blogspot.com/?m=0">
